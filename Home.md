@@ -29,9 +29,9 @@ deploying, restarting remote service will not break the application.
 
 ### Run Test
 
-SFN currently doesn't provide any unit tests of the framework (but dependency 
-modules do), the only way to test it is simply clone the repository from GitHub 
-to your computer, install all the dependencies and run the built-in 
+SFN currently doesn't provide any unit test of the framework (but dependency 
+modules do), the only way to test it is simply cloning the repository from
+GitHub to your computer, install all the dependencies and run the built-in 
 documentation website.
 
 ```sh
