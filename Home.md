@@ -2,6 +2,11 @@
 
 **An easy and elegant web-based service framework for Node.js**
 
+* Node.js v10.0+
+* ES 2018
+* TypeScript
+* MIT License
+
 ## Easy and Elegant
 
 SFN provides a set of friendly and elegant APIs, you can use them to build an expressive
