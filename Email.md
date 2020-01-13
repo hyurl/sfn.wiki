@@ -1,4 +1,4 @@
-<!-- title: E-mail; order: 15 -->
+<!-- title: Email; order: 15 -->
 # Concept
 
 Since v0.6, it is recommended that the developer should implement his own mail
