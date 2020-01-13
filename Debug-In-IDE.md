@@ -52,9 +52,10 @@ support for TypeScript as well. First, open your project directory in a WebStorm
 window, click the button **Run** on the top menu, and select 
 **Add/Edit Configuration** item, a configuration window will self-popup.
 
-Click the plus sign **+** button at top-left, choose item **Node.js**, and you will be 
-asked for inputting detail of the project, select the **Working directory**
-and **JavaScript file** as shown below, click **OK**, and it's done.
+Click the plus sign **+** button at top-left, choose item **Node.js**, and you
+will be asked for inputting detail of the project, select the
+**Working directory** and **JavaScript file** as shown below, click **OK**, and
+it's done.
 
 ![](https://sfnjs.com/images/webstorm-debug.png)
 
