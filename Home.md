@@ -2,10 +2,10 @@
 
 **An easy and elegant web-based service framework for Node.js**
 
-* Node.js v10.0+
-* ES 2018
-* TypeScript
-* MIT License
+* [Node.js v10.0+](http://nodejs.org/)
+* [ES 2018](https://babeljs.io/learn-es2015/)
+* [TypeScript](https://typescriptlang.org)
+* [MIT License](https://opensource.org/licenses/MIT)
 
 ## Easy and Elegant
 
