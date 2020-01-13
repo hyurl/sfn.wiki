@@ -1,6 +1,6 @@
 # SFN
 
-**An easy and elegant web-based service framework for NodeJS.**
+**An easy and elegant web-based service framework for Node.js.**
 
 ## Easy and Elegant
 
