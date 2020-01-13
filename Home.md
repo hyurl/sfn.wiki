@@ -4,8 +4,8 @@
 
 * [Node.js v10.0+](http://nodejs.org/)
 * [ES 2018](https://babeljs.io/learn-es2015/)
-* [TypeScript](https://typescriptlang.org)
-* [MIT License](https://opensource.org/licenses/MIT)
+* [TypeScript](https://typescriptlang.org "SFN always ships with the latest features, make sure your TypeScript compiler is the newest version")
+* [MIT License](https://opensource.org/licenses/MIT "SFN is licensed under the MIT license, you're free to use")
 
 ## Easy and Elegant
 
@@ -24,3 +24,20 @@ and distributively deploy without any modification.
 SFN provides a module solution that allows you, after modifying a source file,
 immediately hot-reload the module and functions without rebooting the process. And when
 deploying, restarting remote service will not break the application.
+
+### Run Test
+
+SFN currently doesn't provide any unit tests of the framework (but dependency 
+modules do), the only way to test it is simply clone the repository from GitHub 
+to your computer, install all the dependencies and run the built-in 
+documentation website.
+
+```sh
+git clone https://github.com/hyurl/sfn
+mkdir ./node_modules
+ln -s ./sfn ./node_modules/sfn # some modules require sfn in node_modules
+cd sfn
+yarn install
+tsc
+node dist
+```
