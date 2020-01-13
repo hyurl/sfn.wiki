@@ -25,6 +25,8 @@ SFN provides a module solution that allows you, after modifying a source file,
 immediately hot-reload the module and functions without rebooting the process. And when
 deploying, restarting remote service will not break the application.
 
+***
+
 ### Run Test
 
 SFN currently doesn't provide any unit tests of the framework (but dependency 
