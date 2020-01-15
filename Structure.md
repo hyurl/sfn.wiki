@@ -19,7 +19,7 @@ just recommended.
         - `websocket.ts` User-defined bootstrap file related to WebSocket controllers.
         - Other files must be loaded by `index.ts`.
     - `controllers/`* The directory that stores controller files.
-    - `locales/`* The directory that stores language packages.
+    - `locales/`* The directory that stores language packs.
     - `models/`* The directory that stores model files.
     - `hooks`* The directory that stores hook files. 
     - `services/`* The directory that stores service files.
@@ -38,7 +38,7 @@ sure they'll be loaded properly.
 
 ## Hot-reloading
 
-The hot-reloading feature was introduced since SFN 0.3, back then only
+The hot-reloading feature was introduced since SFN 0.3, back then only 
 controllers that can be hot-reloaded. However, since version 0.5, SFN introduced
 a new hot-reloading model via [Alar](https://github.com/hyurl/alar) framework,
 now almost all facilities in an SFN project will be hot-reloadable.
